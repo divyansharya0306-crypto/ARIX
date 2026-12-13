@@ -7,13 +7,13 @@ Python For All is a static web app. It can be hosted on GitHub Pages, Netlify, V
 Default password:
 
 ```text
-Ajrix2026
+Arjx2026
 ```
 
 Change it in `script.js`:
 
 ```js
-const PASSWORD = "Ajrix2026";
+const PASSWORD = "Arjx2026";
 ```
 
 ## Host Online
